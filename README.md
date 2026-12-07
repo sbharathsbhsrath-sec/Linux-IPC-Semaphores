@@ -107,8 +107,7 @@ gcc producer_consumer.c -o producer_consumer
 ./producer_consumer
 
 ## OUTPUT
-<img width="696" height="412" alt="Screenshot 2026-12-07 182321" src="https://github.com/user-attachments/assets/8c27058e-a4fe-4bb3-bfc7-a5029d16cf54" />
-
+<img width="364" height="309" alt="image" src="https://github.com/user-attachments/assets/c76f5b72-6f97-4e13-a1cb-7eb610ff8d4c" />
 
 
 
